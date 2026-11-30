@@ -10,7 +10,7 @@ name: field-day
 
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_USER: fieldday
       POSTGRES_PASSWORD: fieldday
